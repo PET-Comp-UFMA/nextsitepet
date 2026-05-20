@@ -1,7 +1,8 @@
 FROM node:20
 
 RUN corepack enable
-RUN corepack prepare pnpm@latest --activate
+
+RUN corepack prepare pnpm@9.15.9 --activate
 
 WORKDIR /app
 
